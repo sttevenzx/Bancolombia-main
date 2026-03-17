@@ -1,0 +1,244 @@
+.bc-page {
+  min-height: 100vh;
+  height: 100vh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  background:
+    radial-gradient(900px 520px at 80% 0%, rgba(141, 120, 197, 0.22), transparent 60%),
+    radial-gradient(860px 520px at 10% 20%, rgba(243, 161, 95, 0.22), transparent 55%),
+    radial-gradient(1100px 700px at 50% 0%, rgba(255, 234, 0, 0.16), transparent 65%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.02), rgba(255, 255, 255, 0));
+}
+
+.bc-main {
+  flex: 1 1 auto;
+  overflow: auto;
+}
+
+/* Banner */
+.bc-logoBanner {
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+  background: #000;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  flex: 0 0 auto;
+  position: relative;
+}
+
+.bc-logoBannerImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 1%;
+  filter: saturate(1.02) contrast(1.05);
+}
+
+.bc-bannerTitle {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 18px;
+  text-align: center;
+  color: rgba(255, 255, 255, 0.96);
+  font-weight: 900;
+  letter-spacing: -0.03em;
+  font-size: clamp(18px, 2.4vw, 36px);
+  text-shadow: 0 10px 30px rgba(0, 0, 0, 0.72);
+  pointer-events: none;
+}
+
+/* Navbar */
+.bc-navbar {
+  background: rgba(11, 11, 11, 0.82);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+}
+
+.bc-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 260px;
+}
+
+.bc-brand-text {
+  display: grid;
+  line-height: 1.1;
+}
+
+.bc-brand-title {
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.bc-brand-sub {
+  color: var(--bc-muted);
+  font-size: 0.85rem;
+}
+
+.bc-nav .nav-link {
+  color: rgba(255, 255, 255, 0.78);
+  font-weight: 650;
+  border-radius: 999px;
+  padding: 0.5rem 0.85rem;
+}
+
+.bc-nav .nav-link:hover {
+  color: rgba(255, 255, 255, 0.92);
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.bc-nav .nav-link.active {
+  color: #0b0b0b;
+  background: var(--bc-yellow);
+}
+
+/* Card */
+.bc-card {
+  background: rgba(17, 19, 25, 0.82);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 22px 60px rgba(0, 0, 0, 0.4);
+}
+
+.bc-card-header {
+  background: linear-gradient(
+    90deg,
+    rgba(255, 234, 0, 0.14),
+    rgba(141, 120, 197, 0.12),
+    rgba(243, 161, 95, 0.12)
+  );
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.bc-subtitle {
+  color: var(--bc-muted);
+}
+
+.bc-input {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  color: var(--bc-text);
+}
+
+.bc-input:focus {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 234, 0, 0.55);
+  box-shadow: 0 0 0 0.2rem rgba(255, 234, 0, 0.18);
+  color: var(--bc-text);
+}
+
+/* Table */
+.bc-table {
+  --bs-table-bg: transparent;
+  --bs-table-color: var(--bc-text);
+  --bs-table-border-color: rgba(255, 255, 255, 0.12);
+  --bs-table-striped-bg: rgba(255, 255, 255, 0.03);
+  --bs-table-hover-bg: rgba(255, 234, 0, 0.08);
+}
+
+.bc-badge {
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.06);
+  color: rgba(255, 255, 255, 0.86);
+}
+
+.bc-btn-primary {
+  background: var(--bc-yellow);
+  border-color: var(--bc-yellow);
+  color: #0b0b0b;
+  font-weight: 800;
+}
+
+.bc-btn-primary:hover {
+  background: #ffe03a;
+  border-color: #ffe03a;
+  color: #0b0b0b;
+}
+
+.bc-btn-outline {
+  border-color: rgba(255, 234, 0, 0.55);
+  color: rgba(255, 234, 0, 0.92);
+}
+
+.bc-btn-outline:hover {
+  background: rgba(255, 234, 0, 0.12);
+  border-color: rgba(255, 234, 0, 0.75);
+  color: rgba(255, 234, 0, 0.98);
+}
+
+.bc-link {
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.bc-link:hover {
+  color: var(--bc-yellow);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 2px;
+}
+
+.bc-meta {
+  color: var(--bc-muted);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.bc-ellipsis {
+  max-width: 62ch;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Footer */
+.bc-footer {
+  width: 100%;
+  height: 100px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(11, 11, 11, 0.82);
+  backdrop-filter: blur(10px);
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bc-footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 24px;
+}
+
+.bc-footer-logo {
+  height: 90px;
+  width: auto;
+  opacity: 0.92;
+  filter: brightness(0) invert(1) drop-shadow(0 2px 12px rgba(58, 57, 18, 0.6));
+  transition: opacity 0.2s ease;
+}
+
+
+.bc-footer-logo:hover {
+  opacity: 1;
+}
+
+  .bc-brand {
+    min-width: unset;
+  }
+
+  .bc-logoBanner {
+    height: 150px;
+  }
+
+  .bc-footer {
+    height: 80px;
+  }
+
+  .bc-footer-logo {
+    height: 120px;
+  }
